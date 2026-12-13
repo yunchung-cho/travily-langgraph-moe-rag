@@ -15,4 +15,6 @@ The project is organized into three core modules based on their unique architect
 * **`02_rag_enhanced_moe`**
   * A hybrid architecture that maximizes model throughput and contextual accuracy by coupling Retrieval-Augmented Generation (RAG) with MoE.
   * Designed so that external knowledge base retrievals directly inform both the MoE expert routing gate and the final token generation.
+* **`a-visual-&-hands-on-guide-to-agent-workflows`**
+  * A structured, visual walkthrough of core LangGraph building blocks—covering state schemas, modular nodes, and conditional routing logic.
 
